@@ -1,9 +1,9 @@
-[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki)
+[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki)
 
 ---
 
 ## Web Based Training and Courses
-[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki/Training-and-Resources)   
+[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki/Training-and-Resources)   
 
 * https://software-carpentry.org/
 * https://www.datacamp.com/
@@ -13,7 +13,7 @@
 
 
 ## Web Articles
-[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki/Training-and-Resources)    
+[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki/Training-and-Resources)    
 
 * https://egret.psychol.cam.ac.uk/statistics/R/index.html
 * https://www.r-bloggers.com/how-to-learn-r-2/
@@ -24,14 +24,14 @@
 
 
 ## Forums, Blogs and Instant Messaging
-[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki/Training-and-Resources)   
+[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki/Training-and-Resources)   
 
 * https://stackoverflow.com/questions/tagged/r
 * http://firsttimeprogrammer.blogspot.co.uk/search/label/R
 * https://t.co/rNQwo6Tu6C [Slack group]
 
 ## Books and Journal Articles
-[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki/Training-and-Resources)   
+[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki/Training-and-Resources)   
 * R for Data Science - Garrett Grolemund and Hadley Wickham
 * Advanced R - Hadley Wickham
 * R in a Nutshell - Joseph Adler
@@ -41,7 +41,7 @@
 
 
 ## In Person Training and Lectures
-[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki/Training-and-Resources)   
+[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki/Training-and-Resources)   
 
 * https://www.prstatistics.com/courses/
 * https://sites.google.com/site/rssglasgow/events
@@ -49,13 +49,13 @@
 
 
 ## Presentations
-[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki/Training-and-Resources)   
+[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki/Training-and-Resources)   
 
 * https://channel9.msdn.com/Events/useR-international-R-User-conferences/useR-International-R-User-2017-Conference
 
 
 ## Repositories for Code
-[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki/Training-and-Resources)   
+[**Return to Top**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki/Training-and-Resources)   
 
 * https://github.com/
 * https://cran.r-project.org/
@@ -63,4 +63,4 @@
 * https://git-scm.com/ (requires download)
 
 ---
-[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki)
+[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki)
