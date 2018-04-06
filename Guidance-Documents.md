@@ -5,4 +5,4 @@
 
 * Automate processes such as report writing with R Markdown or similar.
 ---
-[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki)   
+[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki)   
