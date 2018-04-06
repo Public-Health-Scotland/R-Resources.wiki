@@ -8,4 +8,4 @@
 | shiny | Creates interactive visualisations |
 | dplyrXdf | Stores data in a different way to allow analysis of large files |
 ---
-[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-HSC-Scotland/wiki)   
+[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki)   
