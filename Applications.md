@@ -6,14 +6,3 @@
 | [R Shiny](http://shiny.rstudio.com/)  | Turn your analyses into interactive web applications  |
 ---
 [**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki)   
-
-GUIDANCE DOCUMENTS
-
-## Suggested Documentation for R
-* Introductory-level information on how to connect R to our servers and databases. 
-
-* Program efficiently, e.g. how to manage large datasets with limited memory, recommended packages for data analysis etc.
-
-* Automate processes such as report writing with R Markdown or similar.
----
-[**Return to Home**](https://github.com/Health-SocialCare-Scotland/R-Resources/wiki)   
